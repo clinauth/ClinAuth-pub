@@ -1,0 +1,20 @@
+# Transcripts / experiment outputs
+B/results/
+D/results/
+A/
+ClinAuth-800.csv
+**/results/
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# OS junk
+.DS_Store

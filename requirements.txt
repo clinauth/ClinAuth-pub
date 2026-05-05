@@ -1,0 +1,3 @@
+# Pin litellm to the exact version required by the project.
+# Do NOT upgrade this package or use a looser spec — security/privacy requirement.
+litellm==1.82.6
